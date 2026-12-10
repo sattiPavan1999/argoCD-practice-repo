@@ -14,6 +14,6 @@ spec:
     spec:
       containers:
       - name: mycont-1
-        image: shaikmustafa/dm
+        image: shaikmustafa/paytm:bus
         ports:
         - containerPort: 80
